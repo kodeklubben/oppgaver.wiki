@@ -53,9 +53,13 @@ kommandoen
 
     sudo dnf install ./atom.x86_64.rpm
 
-**Arch Linux:** Atom ligger i AUR så bruk den AUR-hjelperen du vil, for eksempel
+**Arch Linux:** Atom er i repoene, så bare kjør 
 
-    yaourt -S atom
+    sudo pacman -S atom
+
+**OpenSUSE:** Følg Fedora sin instruksjoner, men ikke installer med DNF. Bruk denne kommandoen:
+
+    sudo zypper in ./atom.x86_64.rpm
 
 # Del 1: Introduksjon
 
